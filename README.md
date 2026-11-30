@@ -364,6 +364,8 @@ Beekeeper currently supports Graphite and Prometheus metrics.
 
 Prometheus metrics are exposed at `/actuator/prometheus`.
 
+Note: `beekeeper-api` only supports Prometheus metrics.
+
 Graphite metrics require configuration to enable. If Graphite is enabled, both host and prefix are required. If they are not provided, the application will throw an exception and not start.
 
 The following table shows the configuration that can be provided:
